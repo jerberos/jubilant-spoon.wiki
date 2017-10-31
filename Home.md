@@ -1,2 +1,2 @@
-Welcome to the jubilant-spoon wiki!
-****Enjoy
+Welcome to the jubilant-spoon wiki!  
+Enjoy
